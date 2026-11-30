@@ -1,10 +1,13 @@
+
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+import BrandCurve from "../BrandCurve/BrandCurve";
 import "./TreatmentsPageHero.css";
 
 function TreatmentsPageHero() {
   const treatmentLinks = [
     { label: "Anti-wrinkle", href: "#anti-wrinkle" },
-    { label: "Dermal fillers", href: "#fillers" },
+    { label: "Microneedling", href: "#microneedling" },
     { label: "Skin boosters", href: "#skin-boosters" },
     { label: "Polynucleotides", href: "#polynucleotides" },
     { label: "Fat dissolving", href: "#fat-dissolving" },
@@ -21,7 +24,7 @@ function TreatmentsPageHero() {
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
         <div className="treatments-breadcrumb">
-          <a href="/">Home</a>
+          <Link to="/">Home</Link>
           <span>/</span>
           <span>Treatments</span>
         </div>
@@ -29,6 +32,8 @@ function TreatmentsPageHero() {
         <h1 className="treatments-page-title">
           Our <em>treatments</em>
         </h1>
+
+        <BrandCurve />
 
         <p className="treatments-page-description">
           Every treatment begins with a consultation and a prescription

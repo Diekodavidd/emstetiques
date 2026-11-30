@@ -1,8 +1,7 @@
 
 import { motion } from "framer-motion";
 import "./Hero.css";
-import { Link, NavLink } from "react-router-dom";
-// import heroImage from "";
+import { NavLink } from "react-router-dom";
 
 function Hero() {
   return (
@@ -14,49 +13,36 @@ function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, ease: "easeOut" }}
         >
-         <p className="hero-eyebrow">Advanced facial aesthetics</p>
+          <p className="hero-eyebrow">Advanced facial aesthetics</p>
 
-
-
-<h1 className="hero-title">
-  Refine. Define.
-  <br />
-  <em>Enhance.</em>
-</h1>
+          <h1 className="hero-title">
+            Refine. Define.
+            <br />
+            <em>Enhance.</em>
+          </h1>
 
           <p className="hero-description">
             Expert-led aesthetic treatments designed to sculpt, rejuvenate and
             elevate your natural beauty. From subtle enhancements to full
-            facial contouring, we create bespoke results that complement your
-            unique features.
+            facial rejuvenation.
           </p>
 
           <div className="hero-actions">
-           <NavLink to="/contact" className="hero-primary">
+            <NavLink to="/contact" className="hero-primary">
               Book your consultation
             </NavLink>
 
-                <NavLink to="/treatments"
-                              className="hero-secondary"
-
-                >              View treatments
-</NavLink>
+            <NavLink to="/treatments" className="hero-secondary">
+              View treatments
+            </NavLink>
           </div>
 
           <div className="hero-stats">
             <div className="hero-stat">
               <div className="hero-stat-value">GPhC</div>
-              <div className="hero-stat-label">Registered prescriber</div>
-            </div>
-
-            <div className="hero-stat">
-              <div className="hero-stat-value">1,200+</div>
-              <div className="hero-stat-label">Treatments delivered</div>
-            </div>
-
-            <div className="hero-stat">
-              <div className="hero-stat-value">5.0</div>
-              <div className="hero-stat-label">Average client rating</div>
+              <div className="hero-stat-label">
+                Registered prescriber
+              </div>
             </div>
           </div>
         </motion.div>
@@ -69,12 +55,12 @@ function Hero() {
         >
           <div className="hero-visual-border"></div>
 
-         <div className="hero-portrait">
-  <img
-    src="https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398859/hero1_q6uchi.jpg"
-    alt="Facial aesthetics treatment"
-  />
-</div>
+          <div className="hero-portrait">
+            <img
+              src="https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398859/hero1_q6uchi.jpg"
+              alt="Emstetiques aesthetic treatment"
+            />
+          </div>
 
           <div className="hero-badge">
             <span className="hero-badge-icon">E</span>

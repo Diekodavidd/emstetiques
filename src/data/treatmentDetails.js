@@ -27,33 +27,35 @@ const treatmentDetails = [
 
   },
 
-  {
-    id: "fillers",
-    category: "Dermal fillers",
-    title: "Enhance, define & restore volume",
-    titleAccent: "restore volume",
-    description:
-      "Bespoke filler treatments designed to sculpt and rejuvenate facial features while maintaining natural balance.",
-    imageLabel: "Lip / filler treatment photo",
-    imageVariant: "dark",
-    points: [
-      {
-        label: "Perfect for:",
-        text: "lips, cheeks, jawline, chin, nasolabial folds.",
-      },
-      {
-        label: "How it works:",
-        text: "hyaluronic acid fillers restore lost volume, enhance definition and smooth deep lines.",
-      },
-      {
-        label: "Results:",
-        text: "instant enhancement, lasting 6–12 months.",
-      },
-    ],
-    buttonText: "Book filler consultation",
-     avatar:"https://res.cloudinary.com/zy7u4nqi/image/upload/v1789400220/asv_vttq5e.jpg"
-
-  },
+ 
+{
+  id: "microneedling",
+  category: "Microneedling",
+  title: "Refresh, refine & renew your skin",
+  titleAccent: "renew your skin",
+  description:
+    "Microneedling is a skin-rejuvenation treatment that uses fine needles to create controlled micro-channels in the skin, supporting the skin's natural renewal process and improving the appearance of texture and tone.",
+  imageLabel: "Microneedling skin treatment",
+  imageVariant: "light",
+  points: [
+    {
+      label: "Perfect for:",
+      text: "uneven skin texture, enlarged pores, fine lines and the appearance of acne scarring.",
+    },
+    {
+      label: "How it works:",
+      text: "fine needles create controlled micro-channels in the skin to support its natural renewal process.",
+    },
+    {
+      label: "Results:",
+      text: "improvements develop gradually. Your clinician will recommend a suitable treatment plan following consultation.",
+    },
+  ],
+  buttonText: "Book microneedling consultation",
+  avatar:
+    "https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398860/Skin_ub2hah.png"
+},
+ 
 
   {
     id: "skin-boosters",
@@ -123,7 +125,7 @@ const treatmentDetails = [
     points: [
       {
         label: "Perfect for:",
-        text: "double chin, abdomen, thighs, love handles.",
+text: "double chin, abdomen, arms, love handles.",
       },
       {
         label: "How it works:",

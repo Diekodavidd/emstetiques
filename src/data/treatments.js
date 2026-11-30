@@ -7,13 +7,15 @@ const treatments = [
     slot: "Anti-wrinkle",
     avatar:"https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398861/Anti1_coo4qq.png"
   },
-  {
-    name: "Dermal Fillers",
-    copy: "Contour, define and restore lost volume across cheeks, jaw and chin.",
-    from: "From £180",
-    slot: "Dermal filler",
-    avatar:"https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398860/Dermal_pr2yw8.png"
-  },
+ 
+{
+  name: "Microneedling",
+  copy: "A skin-rejuvenation treatment designed to improve the appearance of skin texture, tone and acne scarring.",
+  from: "Enquire for pricing",
+  slot: "Microneedling",
+  avatar: "https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398860/Skin_ub2hah.png"
+},
+
   {
     name: "Lip Enhancement",
     copy: "Subtle or bold — tailored lip treatments for shape, hydration and definition.",

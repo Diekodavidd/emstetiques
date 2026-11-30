@@ -598,7 +598,15 @@
     padding: 10px 12px;
   }
 }
+.hero-stats {
+  display: flex;
+  justify-content: flex-start;
+  gap: 0;
+}
 
+.hero-stat {
+  min-width: 180px;
+}
 @media (max-width: 480px) {
   .hero-tagline {
     font-size: 17px;
