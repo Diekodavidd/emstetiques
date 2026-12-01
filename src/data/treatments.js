@@ -15,14 +15,6 @@ const treatments = [
   slot: "Microneedling",
   avatar: "https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398860/Skin_ub2hah.png"
 },
-
-  {
-    name: "Lip Enhancement",
-    copy: "Subtle or bold — tailored lip treatments for shape, hydration and definition.",
-    from: "From £160",
-    slot: "Lip enhancement",
-    avatar:"https://res.cloudinary.com/zy7u4nqi/image/upload/v1789398861/Lip_xgsqzj.png"
-  },
   {
     name: "Skin Rejuvenation",
     copy: "Skin boosters and polynucleotides to hydrate, revitalise and restore glow.",

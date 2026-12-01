@@ -27,7 +27,7 @@ function AboutPageHero() {
 
           <p className="about-page-description">
             A pharmacist-prescriber led clinic committed to enhancing your
-            natural beauty in a safe, regulated, clinical environment —
+            natural beauty in a safe, regulated, clinical environment ,
             blending medical rigour with a genuinely personal approach.
           </p>
         </motion.div>

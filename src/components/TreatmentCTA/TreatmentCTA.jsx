@@ -19,7 +19,7 @@ function TreatmentCTA() {
 
         <p className="treatment-cta-description">
           Book a complimentary consultation. We'll assess your face, talk
-          through options and give you an honest plan — including doing
+          through options and give you an honest plan , including doing
           nothing at all.
         </p>
 

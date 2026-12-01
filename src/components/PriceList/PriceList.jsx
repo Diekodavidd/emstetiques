@@ -57,7 +57,7 @@ function PriceList() {
 
         <p className="price-list-note">
           Consultations are complimentary and redeemable against treatment.
-          Prices are indicative — your final plan is confirmed in clinic.
+          Prices are indicative , your final plan is confirmed in clinic.
         </p>
       </div>
     </section>

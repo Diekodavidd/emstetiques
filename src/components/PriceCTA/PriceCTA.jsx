@@ -18,7 +18,7 @@ function PriceCTA() {
         </h2>
 
         <p className="price-cta-description">
-          Packages and payment plans are available on request — just ask at
+          Packages and payment plans are available on request , just ask at
           your consultation.
         </p>
 

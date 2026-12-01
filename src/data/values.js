@@ -11,7 +11,7 @@ const values = [
   },
   {
     title: "Subtlety",
-    text: "Conservative dosing and staged plans — we build results gradually rather than all at once.",
+    text: "Conservative dosing and staged plans , we build results gradually rather than all at once.",
     dotColor: "#C4707F",
   },
   {

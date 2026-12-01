@@ -27,16 +27,16 @@ function AboutStory() {
             medicine, and they should be delivered by someone qualified to
             prescribe them. As a registered pharmacist independent prescriber,
             every consultation, prescription and treatment here is handled by
-            the same clinician — no remote prescriber signing off a face
+            the same clinician , no remote prescriber signing off a face
             they've never seen.
           </p>
 
           <p>
             Founded on the belief that ageing should be a natural and graceful
             process, the clinic is a space where clients of all ages feel able
-            to embrace how they look. We offer medically backed treatments —
+            to embrace how they look. We offer medically backed treatments ,
             anti-ageing injectables, advanced skin therapies and regenerative
-            options — always sourced through licensed pharmacy channels and
+            options , always sourced through licensed pharmacy channels and
             fully traceable.
           </p>
 

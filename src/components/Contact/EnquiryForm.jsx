@@ -78,8 +78,7 @@ function EnquiryForm() {
           >
             <option>Anti-wrinkle injections</option>
             <option>Dermal fillers</option>
-            <option>Lip enhancement</option>
-            <option>Skin rejuvenation</option>
+s            <option>Skin rejuvenation</option>
             <option>Not sure yet</option>
           </select>
         </label>

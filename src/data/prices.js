@@ -15,16 +15,6 @@ const prices = [
     price: "£200",
   },
   {
-    name: "Lip filler",
-    note: "0.5ml – 1ml",
-    price: "£160",
-  },
-  {
-    name: "Cheek / jaw filler",
-    note: "Per 1ml",
-    price: "£220",
-  },
-  {
     name: "Profhilo",
     note: "Course of two",
     price: "£420",

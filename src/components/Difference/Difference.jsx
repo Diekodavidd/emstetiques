@@ -7,7 +7,7 @@ const differences = [
   {
     title: "Full consultation",
     copy:
-      "Facial assessment, medical history and honest advice — including when the answer is no treatment at all.",
+      "Facial assessment, medical history and honest advice , including when the answer is no treatment at all.",
     color: "#F6C9CE",
   },
   {
@@ -50,7 +50,7 @@ function Difference() {
           <BrandCurve />
 
           <p className="difference-description">
-            We don't just offer treatments — we offer a personalised
+            We don't just offer treatments , we provide personalised
             experience grounded in care, clinical excellence and results that
             speak for themselves. From the moment you arrive, every detail is
             designed to give you confidence in your journey and comfort in our

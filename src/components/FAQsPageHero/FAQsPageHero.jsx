@@ -27,7 +27,7 @@ function FAQsPageHero() {
         <BrandCurve />
 
         <p className="faqs-page-description">
-          The questions we're asked most, answered plainly. Anything else —
+          The questions we're asked most, answered plainly. Anything else ,
           message the clinic and you'll speak to your prescriber directly.
         </p>
       </motion.div>

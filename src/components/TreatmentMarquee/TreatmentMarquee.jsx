@@ -4,7 +4,6 @@ import "./TreatmentMarquee.css";
 const treatments = [
   "Anti-wrinkle",
   "Dermal fillers",
-  "Lip enhancement",
   "Skin boosters",
   "Polynucleotides",
   "Profhilo",

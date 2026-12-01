@@ -14,7 +14,6 @@ const initialForm = {
 const treatmentOptions = [
   "Anti-wrinkle injections",
   "Dermal fillers",
-  "Lip enhancement",
   "Skin boosters",
   "Polynucleotides",
   "Fat dissolving",

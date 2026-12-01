@@ -50,11 +50,9 @@ function About() {
           <BrandCurve />
 
           <p className="about-description">
-            At Emstetiques we go beyond aesthetics — we focus on harmonising
-            your features for balanced, natural results. Led by a qualified
-            pharmacist independent prescriber with a commitment to safety and
-            precision, we use refined techniques so you leave looking, and
-            feeling, your best.
+            Led by a qualified
+            pharmacist independent prescriber,we combine clinical expertise with refined aesthetic techniques, 
+            prioritising safety and precision to help you look and feel your best.
           </p>
 
           <div className="about-features">
@@ -79,7 +77,7 @@ function About() {
               </div>
 
               <p>
-                Enhancements that read as you, rested — never overdone, never
+                Enhancements that read as you, rested , never overdone, never
                 generic.
               </p>
             </div>

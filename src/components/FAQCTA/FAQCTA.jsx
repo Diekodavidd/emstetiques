@@ -20,7 +20,7 @@ function FAQCTA() {
         </h2>
 
         <p className="faq-cta-description">
-          Message the clinic — no bots, no call centre. You'll get an answer
+          Message the clinic , no bots, no call centre. You'll get an answer
           from the person who would treat you.
         </p>
 

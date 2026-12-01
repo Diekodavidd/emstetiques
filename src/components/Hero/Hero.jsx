@@ -23,8 +23,7 @@ function Hero() {
 
           <p className="hero-description">
             Expert-led aesthetic treatments designed to sculpt, rejuvenate and
-            elevate your natural beauty. From subtle enhancements to full
-            facial rejuvenation.
+            elevate your natural beauty.
           </p>
 
           <div className="hero-actions">
@@ -63,7 +62,7 @@ function Hero() {
           </div>
 
           <div className="hero-badge">
-            <span className="hero-badge-icon">E</span>
+            <span className="hero-badge-icon"></span>
 
             <span className="hero-badge-text">
               <span>Independent prescriber</span>
